@@ -6,17 +6,25 @@
 <p>The app uses YouTube API Services. By using the app you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's privacy practices are described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h2>What data the app accesses</h2>
 <ul>
-<li>With the channel owner's permission (Google OAuth), the app uploads videos to the owner's own channel, sets their title, description, tags and scheduled publish time, and posts comments on those videos.</li>
-<li>It reads public statistics (views, likes, comments, subscriber count) of the owner's own channel, to see how its videos perform.</li>
+<li>With the channel owner's permission (Google OAuth), the app uploads videos to the owner's own channel, sets their title, description, tags and scheduled publish time, and posts comments on those videos. It can also read and update the channel's description, keywords, language, country and made-for-kids setting.</li>
+<li>It reads public statistics (views, likes, comments, subscriber count) and the video list of the owner's own channel, to show the owner how the videos perform.</li>
 </ul>
 <h2>How data is stored and shared</h2>
 <ul>
-<li>OAuth tokens and statistics are stored only on the owner's computer. They are not sent to any server run by the app.</li>
+<li>OAuth tokens and statistics are stored only on the owner's computer. They are not sent to any server run by the app, and are not sent to AI services.</li>
+<li>When a video is uploaded, its title, link and scheduled time are sent to the owner in a private Telegram chat.</li>
 <li>The app does not collect, sell or share personal data of any user or viewer, does not use cookies, and shows no ads.</li>
 <li>The app does not access other people's YouTube accounts.</li>
 </ul>
+<h2>How long data is kept</h2>
+<ul>
+<li>Channel and video statistics are refreshed when the owner opens the app's dashboard. Statistics that have not been refreshed are deleted within 30 days.</li>
+<li>The titles, video IDs and publish times of the owner's own uploads are kept as the record of what was published.</li>
+<li>OAuth tokens are kept until the owner revokes access or deletes them.</li>
+<li>The owner can delete all stored data at any time by deleting the app's data folder. Deletion requests sent through the contact link below are completed within 7 days.</li>
+</ul>
 <h2>Revoking access</h2>
-<p>Access can be revoked at any time from the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. Locally stored tokens are deleted when access is revoked or the app is removed.</p>
+<p>Access can be revoked at any time from the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. After access is revoked, the stored tokens stop working, and the owner deletes them and any remaining YouTube data from the computer within 7 days.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="https://github.com/yash-solankii/smalldisasters/issues">github.com/yash-solankii/smalldisasters/issues</a></p>
 <footer><a href="./">Home</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></footer></body></html>
